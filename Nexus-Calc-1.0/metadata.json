@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS CALC - Scientific Calculator",
+  "description": "A next-generation scientific calculator and mathematical workspace featuring advanced trigonometry, logarithms, combinatorics, step-by-step solutions, interactive function explorer, and real-time computation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

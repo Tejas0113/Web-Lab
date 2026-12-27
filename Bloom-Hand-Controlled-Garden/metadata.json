@@ -1,0 +1,6 @@
+{
+  "name": "Bloom — Hand Controlled Garden",
+  "description": "An interactive generative art garden controlled by real-time browser hand gestures. Point with your index finger to bloom flowers, open both palms to clear.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

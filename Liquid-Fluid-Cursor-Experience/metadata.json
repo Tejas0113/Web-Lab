@@ -1,0 +1,6 @@
+{
+  "name": "Liquid Fluid Cursor Experience",
+  "description": "A fullscreen GPU-accelerated liquid fluid simulation background with organic vorticity, silky inertia, and responsive pointer physics inspired by modern creative agency aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
